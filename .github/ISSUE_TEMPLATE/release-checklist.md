@@ -50,6 +50,7 @@ Checklist for Thrive release (these should roughly happen in order):
 - [ ] Post on Itch. Can copy-paste the first part of the devblog and link the rest
 - [ ] Link the release on Github to the devblog and link the trailer in the devblog
 - [ ] Post @everyone announcement with the devblog on community Discord (make sure to do it at a time when Americans are awake)
+- [ ] Make sure the announcement is posted on the community forums (https://community.revolutionarygamesstudio.com/c/announcements/5)
 - [ ] After the release: turn the auto comment to Github off
 - [ ] Set vertical stream layout on YouTube *when starting the stream* (so that mobile viewers don't have a terrible time)
 - [ ] Have the release livestream
